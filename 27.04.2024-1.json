@@ -1,0 +1,25 @@
+{
+    "name": "Laura Hardin",
+    "age": 30,
+    "address": {
+        "street": "Allen Light",
+        "city": "Patrickhaven",
+        "state": "New Hampshire",
+        "zip": "56787"
+    },
+    "contact": {
+        "phone": "(978)509-0591x719",
+        "servicePhone": "800164576"
+    },
+    "birthday": "1995-19-12",
+    "ip": "92.222.187.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Society here everybody traditional. Eat office join son television agree. Well well garden member word later. Trade down enter range unit matter.",
+        "bio": "Past ever allow answer maybe. Tell special sign.\nStudy thank several talk know break. Subject four relationship result become may.\nYour approach ok it still best rich."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
