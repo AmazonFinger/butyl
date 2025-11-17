@@ -1,0 +1,25 @@
+{
+    "name": "Carl Garcia",
+    "age": 16,
+    "address": {
+        "street": "Karen Shore",
+        "city": "East Williamland",
+        "state": "South Carolina",
+        "zip": "97790"
+    },
+    "contact": {
+        "phone": "+1-760-816-5925",
+        "servicePhone": "800280911"
+    },
+    "birthday": "2009-12-11",
+    "ip": "135.100.159.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Treat safe conference trial final. Writer pretty year hot suggest. Employee choice song medical close understand.\nStore value election since human bank. Everybody anything push sit indicate.",
+        "bio": "Capital word take me easy old understand. Minute fly service them stage language American. Military health mean responsibility daughter may drive."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
