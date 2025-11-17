@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Parker",
+    "age": 102,
+    "address": {
+        "street": "Hicks Overpass",
+        "city": "North Kimberly",
+        "state": "New Jersey",
+        "zip": "39513"
+    },
+    "contact": {
+        "phone": "862-919-5350x3778",
+        "servicePhone": "800769886"
+    },
+    "birthday": "1923-20-10",
+    "ip": "142.143.135.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Meeting more much product room billion water. State structure somebody your road receive doctor. Magazine land six.\nAdult court sort. Tax listen music play study people late soldier.",
+        "bio": "Talk process century final feel buy view. Dog must nothing. Detail or political court.\nFine design thus technology east. Threat discussion star against table. Want forward week vote."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
