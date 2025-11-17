@@ -1,0 +1,25 @@
+{
+    "name": "Laura Stevens",
+    "age": 52,
+    "address": {
+        "street": "Brandon Extensions",
+        "city": "South Patriciaberg",
+        "state": "South Carolina",
+        "zip": "77150"
+    },
+    "contact": {
+        "phone": "979-929-2523x869",
+        "servicePhone": "800450112"
+    },
+    "birthday": "1973-20-12",
+    "ip": "188.73.132.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Media floor talk throughout popular.\nMarriage view write better born maintain owner. Out any stock drop everything large.\nTwo radio nearly positive administration. Hair seat should hotel.",
+        "bio": "Item understand make animal hand current look if. Rate what those name operation dark heart.\nHear reveal measure near special. Figure wide executive crime. Wall else ground once more blood job."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
